@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galaktický Encoder — Světelné meče & Vesmírné války</title>
+  <link rel="stylesheet" href="kalkulačka_style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <div class="logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L15 8l7 1-5 4 2 7-7-3-7 3 2-7-5-4 7-1z"></path>
+          </svg>
+        </div>
+        <div>
+          <h1>Galaktický Encoder <span>— Kóduj text pomocí síly</span></h1>
+        </div>
+      </div>
+      <div class="cornerName">
+        <strong>Matěj Ujhelský</strong>
+        <small>3.E — INF3</small>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="panel">
+        <label>Vstupní text</label>
+        <textarea id="inputText" placeholder="Zadejte text, který chcete zakódovat..."></textarea>
+
+        <label>Režim kódování</label>
+        <select id="modeSelect">
+          <option value="unicode">Unicode → binárně (UTF codepoint)</option>
+          <option value="morse">Morseova abeceda</option>
+          <option value="huffman">Huffmanův kód (frekvence + strom)</option>
+        </select>
+
+        <div class="controls">
+          <button id="convertBtn" class="btn primary">Aktivovat meč</button>
+          <button id="clearBtn" class="btn ghost">Zhasnout</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="panel">
+          <h3>Výstup</h3>
+          <div id="output" class="output">Výstup bude zobrazen zde.</div>
+        </div>
+
+        <div class="panel hufArea">
+          <h4>Huffman — četnosti & strom</h4>
+          <div id="freqTable"></div>
+          <div id="treeArea" class="tree">Strom se objeví zde (při Huffman kódování).</div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Autor: Matěj Ujhelský — 3.E — INF3 
+    </footer>
+  </div>
+
+  <script src="kalkulacka_script.js"></script>
+</body>
+</html>
